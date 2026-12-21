@@ -9,7 +9,7 @@
 
 <!-- Open Graph / social preview -->
 <meta property="og:title" content="Umme Farwa — Cybersecurity Portfolio" />
-<meta property="og:description" content="Cybersecurity student building SOC and Blue Team skills: network security, packet analysis, secure coding and IDS." />
+<meta property="og:description" content="Cybersecurity student building SOC and Blue Team skills: network security, packet analysis, secure coding and phishing awareness." />
 <meta property="og:type" content="website" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -334,7 +334,7 @@
     <div class="stat-strip">
       <div class="stat"><div class="num">2nd yr</div><div class="lbl">BS Cybersecurity, HITEC</div></div>
       <div class="stat"><div class="num">Blue Team</div><div class="lbl">Focus area</div></div>
-      <div class="stat"><div class="num">6</div><div class="lbl">Projects &amp; labs</div></div>
+      <div class="stat"><div class="num">5</div><div class="lbl">Documented projects</div></div>
     </div>
    </div>
 
@@ -357,14 +357,14 @@
     <div class="about-grid">
       <div class="about-prose">
         <p>I'm a <strong>second-year BS Cybersecurity student</strong> at HITEC University, interested in both offensive and defensive security — threat detection, incident response, digital forensics and secure coding. I'm most drawn to Blue Team work: understanding network traffic, spotting what looks wrong, and learning how defenders respond.</p>
-        <p>I'm comfortable working in Kali Linux and VirtualBox labs, with a grounding in networking fundamentals. Right now I'm building a packet sniffer, IDS detection rules and a secure code review, alongside my university labs.</p>
+        <p>I'm comfortable working in Kali Linux and VirtualBox labs, with a grounding in networking fundamentals. Through internships with CodeAlpha and Arch Technologies I've built a Python packet sniffer, an interactive phishing awareness module and a secure code review of a Flask app, alongside my university labs.</p>
         <p>I document what I build as public projects, so each repository shows the work and how it was done — not just code.</p>
       </div>
       <div class="snapshot">
         <div class="snap-row"><div class="snap-k">status</div><div class="snap-v">BS Cybersecurity · HITEC University</div></div>
         <div class="snap-row"><div class="snap-k">focus</div><div class="snap-v">Detection, forensics, secure coding</div></div>
         <div class="snap-row"><div class="snap-k">skills</div><div class="snap-v">Packet analysis, Python, Linux</div></div>
-        <div class="snap-row"><div class="snap-k">now</div><div class="snap-v">Building projects · open to opportunities</div></div>
+        <div class="snap-row"><div class="snap-k">now</div><div class="snap-v">Building hands-on projects · open to opportunities</div></div>
         <div class="snap-row"><div class="snap-k">based</div><div class="snap-v">Wah Cantt, Pakistan</div></div>
       </div>
     </div>
@@ -398,7 +398,7 @@
       <div class="focus-card">
         <h3><span class="ico">🔎</span> Application &amp; Offensive Security</h3>
         <ul>
-          <li>Secure code review (learning)</li>
+          <li>Secure code review (Bandit + manual)</li>
           <li>Web app security (OWASP Top 10)</li>
           <li>Recon &amp; scanning basics</li>
         </ul>
@@ -429,14 +429,14 @@
         <div class="verify">Networks, operating systems, databases, information assurance, network security and AI labs</div>
       </div>
       <div class="cert">
-        <div class="issuer">CodeAlpha · Remote · Dec 2026 to Jan 2027</div>
+        <div class="issuer">CodeAlpha · Remote · Dec 2026 to present</div>
         <div class="title">Cyber Security Intern</div>
-        <div class="verify">Packet sniffer, phishing awareness, secure code review, IDS</div>
+        <div class="verify">Packet sniffer, phishing awareness module, secure code review</div>
       </div>
       <div class="cert">
-        <div class="issuer">Self-directed · Home lab</div>
-        <div class="title">Kali Linux &amp; VirtualBox Lab</div>
-        <div class="verify">Reconnaissance, packet capture and log analysis practice</div>
+        <div class="issuer">Arch Technologies · Remote · Dec 2026 to present</div>
+        <div class="title">Cyber Security Intern</div>
+        <div class="verify">Hands-on security tasks, each documented as a project on GitHub</div>
       </div>
     </div>
   </div>
@@ -448,10 +448,9 @@
     <div class="sec-head">
       <div class="sec-tag">// documented engagements</div>
       <h2 class="sec-title">Featured projects</h2>
-      <p style="color:var(--muted); margin-top:12px; font-size:15px;">Hands-on security projects and coursework — each links to its repository and write-up as it's completed.</p>
+      <p style="color:var(--muted); margin-top:12px; font-size:15px;">Hands-on security projects and coursework, each linked to its repository and full write-up.</p>
     </div>
 
-    <!-- When a project is done: turn its <div class="proj"> into <a class="proj" href="REPO_URL" target="_blank" rel="noopener">, update the meta and swap the "soon" tag -->
     <a class="proj" href="https://github.com/Umme-Farwaa/App-Rating-Prediction-ML" target="_blank" rel="noopener">
       <div class="proj-rail">01</div>
       <div class="proj-body">
@@ -469,76 +468,61 @@
       </div>
     </a>
 
-    <div class="proj">
+    <a class="proj" href="https://github.com/Umme-Farwaa/CodeAlpha_Network_Sniffer" target="_blank" rel="noopener">
       <div class="proj-rail">02</div>
       <div class="proj-body">
         <div class="proj-top">
-          <div class="proj-title">🔌 Network Packet Sniffer &amp; Traffic Analysis</div>
-          <div class="proj-meta">in progress</div>
+          <div class="proj-title">🔌 Network Packet Sniffer &amp; Traffic Analysis →</div>
+          <div class="proj-meta">CodeAlpha · 100/100 match</div>
         </div>
-        <p class="proj-desc">A command-line packet sniffer in <strong>Python and Scapy</strong> to capture and decode live network traffic, with results verified against Wireshark.</p>
+        <p class="proj-desc">Command-line packet sniffer in <strong>Python and Scapy</strong> on Kali Linux that decodes IPs, ports, TCP flags, DNS, ARP and ICMP with payload previews. Traced a TCP handshake and DNS lookups packet by packet, showed HTTPS still leaks the site name through SNI, and matched Wireshark's protocol counts <strong>100/100</strong>.</p>
         <div class="tags">
           <span class="tag accent">Python</span>
           <span class="tag">Scapy</span>
           <span class="tag">Wireshark</span>
-          <span class="tag soon">In progress</span>
+          <span class="tag">Kali Linux</span>
         </div>
       </div>
-    </div>
+    </a>
 
-    <div class="proj">
+    <a class="proj" href="https://github.com/Umme-Farwaa/CodeAlpha_Phishing_Awareness" target="_blank" rel="noopener">
       <div class="proj-rail">03</div>
       <div class="proj-body">
         <div class="proj-top">
-          <div class="proj-title">🎣 Phishing Awareness Training Module</div>
-          <div class="proj-meta">planned</div>
+          <div class="proj-title">🎣 Phishing Awareness Training Module →</div>
+          <div class="proj-meta">CodeAlpha · live demo</div>
         </div>
-        <p class="proj-desc">An interactive, self-paced web module teaching users to spot phishing emails, fake sites and social engineering.</p>
+        <p class="proj-desc">Interactive, self-paced training page: a realistic email with <strong>7 hidden red flags</strong> to find, a URL-reading exercise, lessons on phishing types and social engineering tactics, real-world cases and a <strong>10-question quiz</strong> that issues a certificate. Live on GitHub Pages.</p>
         <div class="tags">
-          <span class="tag">HTML / CSS / JS</span>
+          <span class="tag accent">HTML / CSS / JS</span>
           <span class="tag">Security Awareness</span>
-          <span class="tag soon">Planned</span>
+          <span class="tag">Social Engineering</span>
         </div>
       </div>
-    </div>
+    </a>
 
-    <div class="proj">
+    <a class="proj" href="https://github.com/Umme-Farwaa/CodeAlpha_Secure_Coding_Review" target="_blank" rel="noopener">
       <div class="proj-rail">04</div>
       <div class="proj-body">
         <div class="proj-top">
-          <div class="proj-title">🧾 Secure Code Review</div>
-          <div class="proj-meta">planned</div>
+          <div class="proj-title">🧾 Secure Code Review: Flask App →</div>
+          <div class="proj-meta">CodeAlpha · 12 findings</div>
         </div>
-        <p class="proj-desc">A review of a Python/Flask app combining <strong>Bandit</strong> static analysis with manual inspection, mapped to the OWASP Top 10.</p>
+        <p class="proj-desc">Review of a deliberately vulnerable Flask app with <strong>Bandit</strong> and manual route-by-route inspection. Found <strong>12 vulnerabilities</strong> mapped to CWE (SQL injection, stored XSS, IDOR, CSRF, pickle RCE and more), proved them with working exploits, then fixed every one: Bandit issues went from <strong>10 to 0</strong>.</p>
         <div class="tags">
+          <span class="tag accent">Python</span>
           <span class="tag">Bandit</span>
-          <span class="tag">OWASP</span>
+          <span class="tag">OWASP Top 10</span>
           <span class="tag">Flask</span>
-          <span class="tag soon">Planned</span>
         </div>
       </div>
-    </div>
+    </a>
 
-    <div class="proj">
+    <a class="proj" href="https://github.com/Umme-Farwaa/AI-LABS" target="_blank" rel="noopener">
       <div class="proj-rail">05</div>
       <div class="proj-body">
         <div class="proj-top">
-          <div class="proj-title">📡 Network Intrusion Detection (IDS)</div>
-          <div class="proj-meta">planned</div>
-        </div>
-        <p class="proj-desc">Detection rules built with <strong>Snort / Suricata</strong> to flag suspicious traffic on a monitored network.</p>
-        <div class="tags">
-          <span class="tag">Snort</span>
-          <span class="tag">Suricata</span>
-          <span class="tag soon">Planned</span>
-        </div>
-      </div>
-    </div>
-    <a class="proj" href="https://github.com/Umme-Farwaa/AI-LABS" target="_blank" rel="noopener">
-      <div class="proj-rail">06</div>
-      <div class="proj-body">
-        <div class="proj-top">
-          <div class="proj-title">🤖 Artificial Intelligence Labs</div>
+          <div class="proj-title">🤖 Artificial Intelligence Labs →</div>
           <div class="proj-meta">coursework</div>
         </div>
         <p class="proj-desc">Lab work from my <strong>Artificial Intelligence</strong> course at HITEC University, implemented in Python.</p>
@@ -563,13 +547,13 @@
     <div class="skill-block">
       <div class="skill-label">detection &amp; analysis</div>
       <div class="chips">
-        <span class="chip">Wireshark</span><span class="chip">Scapy</span><span class="chip">Nmap</span><span class="chip">Packet analysis</span><span class="chip">IDS basics</span>
+        <span class="chip">Wireshark</span><span class="chip">Scapy</span><span class="chip">Nmap</span><span class="chip">Packet analysis</span><span class="chip">Phishing analysis</span>
       </div>
     </div>
     <div class="skill-block">
       <div class="skill-label">forensics &amp; appsec</div>
       <div class="chips">
-        <span class="chip">File recovery</span><span class="chip">Hashing / integrity</span><span class="chip">Bandit</span><span class="chip">OWASP Top 10</span>
+        <span class="chip">File recovery</span><span class="chip">Hashing / integrity</span><span class="chip">Bandit</span><span class="chip">OWASP Top 10</span><span class="chip">CWE mapping</span><span class="chip">Flask</span>
       </div>
     </div>
     <div class="skill-block">
